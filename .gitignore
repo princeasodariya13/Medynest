@@ -1,7 +1,8 @@
 # ─── FTP / Deployment secrets ───────────────────────────────────────────────
-# The actual sftp.json contains your FTP password.
-# NEVER commit it. This line keeps it out of git.
+# sftp.json and deploy.ps1 both contain your FTP password.
+# NEVER commit them.
 .vscode/sftp.json
+deploy.ps1
 
 # ─── Local-only database configuration ───────────────────────────────────────
 # The production config.php lives on the server only.
