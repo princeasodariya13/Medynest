@@ -1,0 +1,20 @@
+# ─── FTP / Deployment secrets ───────────────────────────────────────────────
+# The actual sftp.json contains your FTP password.
+# NEVER commit it. This line keeps it out of git.
+.vscode/sftp.json
+
+# ─── Local-only database configuration ───────────────────────────────────────
+# The production config.php lives on the server only.
+# The local XAMPP version must not be pushed to any repo.
+includes/config.php
+
+# ─── Development artefacts ───────────────────────────────────────────────────
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# ─── Database dumps (import via phpMyAdmin, not file upload) ─────────────────
+database.sql
